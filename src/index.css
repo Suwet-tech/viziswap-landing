@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #F3F9FB;
+  --color-brand-teal: #0B819B;
+  --color-brand-teal-dark: #066278;
+  --color-brand-tint: #E5F4F8;
+  --color-brand-cyan: #4BB6E8;
+  --color-brand-ink: #0F172A;
+  --color-brand-muted: #64748B;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-ink);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
