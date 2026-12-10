@@ -2,7 +2,7 @@
 
 A modern, responsive React.js landing page built for **ViziSwap**, an offline-first digital business card Android application by **OrganiMind**.
 
-- **Live Demo:** `[PASTE YOUR VERCEL URL HERE]`
+- **Live Demo:** - https://viziswap-landing.vercel.app/
 - **Android App (Closed Testing):** [Google Play Store](https://play.google.com/store/apps/details?id=com.viziswap.app)
 
 ---
